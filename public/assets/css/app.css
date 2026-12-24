@@ -1,0 +1,53 @@
+/* BODY */
+body {
+    background-color: #f4f6f9;
+    margin: 0;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background-color: #212529;
+    min-height: calc(100vh - 56px);
+    padding: 20px 15px;
+}
+
+/* SIDEBAR LINKS */
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #adb5bd;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+/* HOVER */
+.sidebar a:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* ACTIVE LINK */
+.sidebar a.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    padding: 25px;
+    min-height: calc(100vh - 115px);
+}
+
+/* CARDS */
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}

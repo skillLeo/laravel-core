@@ -1,0 +1,52 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.navbar {
+    background-color: #1e293b;
+}
+
+.sidebar {
+    background-color: #1e293b;
+    min-height: calc(100vh - 56px);
+    padding: 20px 10px;
+}
+
+.sidebar h5 {
+    color: #94a3b8;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    display: block;
+    color: #e2e8f0;
+    padding: 10px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-bottom: 4px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #334155;
+    color: #fff;
+}
+
+.main-content {
+    padding: 30px;
+}
+
+.stat-card h5 {
+    opacity: 0.9;
+}
+
+.stat-card h2 {
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #64748b;
+}
